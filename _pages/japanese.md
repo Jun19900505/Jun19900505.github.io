@@ -108,6 +108,6 @@ author_profile: true
 
 ### 2026年
 
-* MFA Conference (Chicago), Workshop on Mathematical Finance and Related Issues (Osaka), CARF-FSA Joint Symposium (Tokyo)
+* CICF, Finance Theory Workshop in Hong Kong, MFA Conference (Chicago), Workshop on Mathematical Finance and Related Issues (Osaka), CARF-FSA Joint Symposium (Tokyo)
 * Seminar: 東京都立大学, JSRI, 一橋大学
 
